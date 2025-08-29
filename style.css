@@ -1,0 +1,52 @@
+body {
+    background-color: #8c4e43; /* Cor de fundo principal */
+    color: white; /* Cor do texto */
+    font-family: 'Times New Roman', Times, serif; /* Exemplo de fonte similar */
+}
+
+/* Estilo para a seção de Boas-vindas */
+header {
+    background-color: transparent;
+    padding-top: 5rem;
+}
+
+header h1 {
+    font-size: 8rem; /* Para "BEM-VINDO" */
+    font-weight: 300;
+}
+
+/* Estilo para a seção de apresentação */
+#apresentacao {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+#apresentacao .row {
+    border-left: 1px solid white; /* Linha divisória */
+}
+
+#apresentacao h1, #apresentacao h2 {
+    font-weight: 300;
+}
+
+/* Estilo para a seção "Sobre a AMAC" */
+#sobre h2 {
+    font-size: 5rem; /* Para o título grande "Sobre a AMAC" */
+    font-weight: 300;
+}
+
+/* Estilo para as seções de texto */
+section p, section h3, section h4 {
+    font-weight: 300;
+}
+
+/* Estilo para as imagens dos projetos */
+#projetos img {
+    width: 150px;
+    height: 150px;
+}
+
+/* Estilo para o rodapé */
+footer {
+    border-top: 1px solid white;
+}

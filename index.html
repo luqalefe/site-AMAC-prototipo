@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAC - Associação dos Músicos do Acre</title>
+    <!-- Inclui a biblioteca Tailwind CSS para estilização moderna e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração personalizada do Tailwind para a nova paleta de cores -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-bg': '#f3f4f6',
+                        'brand-text-dark': '#1f2937',
+                        'brand-text-light': '#4b5563',
+                        'brand-accent': '#2563eb',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Inter', sans-serif;
+            color: #4b5563;
+        }
+
+        /* Efeito de hover mais suave para os links */
+        a:hover {
+            color: #2563eb;
+            transition: color 0.3s ease;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navegação para facilitar a usabilidade -->
+    <nav class="fixed top-0 left-0 right-0 bg-white bg-opacity-90 backdrop-blur-sm z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center py-4 px-4">
+            <!-- Logo da AMAC -->
+            <img src="Logo AMAC.png" alt="Logo da AMAC" class="h-10 w-auto">
+            <div class="space-x-4 text-sm font-bold uppercase">
+                <a href="#sobre" class="text-brand-text-light hover:text-brand-accent">Sobre</a>
+                <a href="#projetos" class="text-brand-text-light hover:text-brand-accent">Projetos</a>
+                <a href="#catalogo" class="text-brand-text-light hover:text-brand-accent">Catálogo</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção Principal com o título central -->
+    <section class="container mx-auto px-4 py-24 md:py-32 text-center">
+        <h1 class="text-4xl md:text-6xl text-brand-text-dark font-bold uppercase leading-tight md:leading-snug">Promovendo Música Local</h1>
+        <p class="mt-4 text-lg md:text-xl font-light text-brand-text-light">Associação dos Músicos do Acre</p>
+    </section>
+
+    <!-- Seção "Sobre a AMAC" -->
+    <section id="sobre" class="container mx-auto px-4 py-16 md:py-24 border-t border-b border-gray-300">
+        <div class="flex flex-col items-start space-y-6 md:space-y-10">
+            <h2 class="text-4xl md:text-5xl font-bold leading-snug text-brand-text-dark">Sobre a AMAC</h2>
+            <p class="text-base md:text-xl font-light leading-relaxed max-w-4xl text-brand-text-light">
+                A Associação dos Músicos do Acre, fundada em 5 de agosto de 1987, tem se dedicado a promover e valorizar a cultura local ao longo de sua trajetória. Desde sua criação, realizou eventos significativos e contribuiu para o desenvolvimento das fundações culturais municipais estaduais. Nos últimos 40 anos, a associação tem se empenhado em dar espaço a novos estilos e talentos, sem deixar reconhecer a importância dos músicos com uma longa trajetória. Dentre suas conquistas, destacam-se a aprovação do Dia da Música Estadual e do Dia Municipal da Música, transformando essas iniciativas em leis que celebram a arte musical em nosso Estado.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção de Projetos -->
+    <section id="projetos" class="container mx-auto px-4 py-16 md:py-24">
+        <h2 class="text-4xl md:text-5xl font-bold text-center mb-12 text-brand-text-dark">Projetos</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+            <!-- Card de Projeto: Música nas Escolas -->
+            <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+                <img src="09.jpeg" alt="Música nas Escolas" class="rounded-full w-36 h-36 object-cover mx-auto mb-4 border-2 border-brand-accent">
+                <h3 class="text-2xl font-bold mb-2 text-brand-text-dark">Música nas Escolas</h3>
+                <p class="text-sm font-light leading-relaxed text-brand-text-light">
+                    O projeto "Música nas Escolas", leva shows de artistas acreanos em escolas públicas do Acre. O objetivo é fomentar a cultura local, despertar o interesse dos alunos pela arte e a nossa cultura local. A proposta não só difunde a música e a arte local, mas também inspira novos talentos, reforça a importância da cultura como ferramenta de desenvolvimento pessoal e social, e promove a inclusão em um ambiente educativo e inspirador.
+                </p>
+            </div>
+
+            <!-- Card de Projeto: Som na Rua -->
+            <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+                <!-- O nome do arquivo foi corrigido para incluir a extensão .png para ser exibido no navegador -->
+                <img src="som_na_rua.png" alt="Som na Rua" class="rounded-full w-36 h-36 object-cover mx-auto mb-4 border-2 border-brand-accent">
+                <h3 class="text-2xl font-bold mb-2 text-brand-text-dark">Som na Rua</h3>
+                <p class="text-sm font-light leading-relaxed text-brand-text-light">
+                    O projeto "Som na Rua", tem como objetivo principal realizar shows gratuitos com bandas e artistas locais em ruas, praças e esquinas. A iniciativa visa fomentar e massificar a arte e a cultura acreana, valorizando os talentos regionais e gerando renda para artistas e comerciantes locais, com apresentações em espaços públicos de fácil acesso e acessibilidade.
+                </p>
+            </div>
+
+            <!-- Card de Projeto: Contar e Cantar -->
+            <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300">
+                <img src="WhatsApp Image 2025-04-16 at 18.48.49 (1).jpeg" alt="Contar e Cantar" class="rounded-full w-36 h-36 object-cover mx-auto mb-4 border-2 border-brand-accent">
+                <h3 class="text-2xl font-bold mb-2 text-brand-text-dark">Contar e Cantar</h3>
+                <p class="text-sm font-light leading-relaxed text-brand-text-light">
+                    O projeto "Contar e Cantar", é uma iniciativa que visa resgatar e valorizar a arte de contar histórias infantis, integrando-a de forma cativante com a música. O objetivo principal é incentivar o hábito da leitura e despertar a imaginação de crianças e adolescentes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Catálogo de Artistas -->
+    <section id="catalogo" class="container mx-auto px-4 py-16 md:py-24">
+        <h2 class="text-4xl md:text-5xl font-bold mb-8 text-brand-text-dark">
+            Catálogo de Artistas e Bandas
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-16">
+            <!-- Vocalistas -->
+            <div>
+                <h4 class="text-xl font-bold mb-2 text-brand-accent">Vocalistas</h4>
+                <p class="font-light leading-relaxed text-brand-text-light">Fernanda Ramos, Aldine Padula, Isabel Cordeiro, Thalyla Soriano, Victória Elisabeth, Duda Modesto, Heloy de Castro, Écio Rogério, Guta, Alberto Ferreira, Fernando Vitor, Jhion Rabelo, Dito Bruzugu, Quilório Farias, Pedro Arco, Bárbara Maia, Edmundo Souza, Raiará Mendes, João Alab, Pedro Costa, Natan PeresSimon Gabriel, Gabriel Santitus, Mozart Lima, Lucas Rafael, Raylan Brayan e Carlinhos Hofre.</p>
+            </div>
+            
+            <!-- Baixistas -->
+            <div>
+                <h4 class="text-xl font-bold mb-2 text-brand-accent">Baixistas</h4>
+                <p class="font-light leading-relaxed text-brand-text-light">Isabel Darah, Luana Gama, João Pedro, Júlio Veras, Ricardinho, André Bandeira, Jr. Sebo, Ícaro Moreira, Marvin Gadelha, André Araújo, C.A., Messias, Clévisson Batista, Rodrigo Augusto e Paulo Sussa.</p>
+            </div>
+            
+            <!-- Guitarristas -->
+            <div>
+                <h4 class="text-xl font-bold mb-2 text-brand-accent">Guitarristas</h4>
+                <p class="font-light leading-relaxed text-brand-text-light">José Coelho, Bruno Moura, Felipe Lima, Jardel Costa, Makoto, Charles Sampaio, Renan Moura, Matheus Araújo, Kauê Canedo, Renan Matos e Lucas Alefe.</p>
+            </div>
+            
+            <!-- Tecladistas -->
+            <div>
+                <h4 class="text-xl font-bold mb-2 text-brand-accent">Tecladistas</h4>
+                <p class="font-light leading-relaxed text-brand-text-light">Mirim Santana, Eduardo Bibiano e João Neto.</p>
+            </div>
+
+            <!-- Bateristas -->
+            <div>
+                <h4 class="text-xl font-bold mb-2 text-brand-accent">Bateristas</h4>
+                <p class="font-light leading-relaxed text-brand-text-light">Elielton Castro, Igor Healer, Bala Padula, Bruno Hadad, Bruno Souza, Jhonny Rocha, Victor Michael, Alessandro Lampião, Fernando Padula e Paulo Nobre.</p>
+            </div>
+            
+            <!-- Bandas -->
+            <div>
+                <h4 class="text-xl font-bold mb-2 text-brand-accent">Bandas</h4>
+                <p class="font-light leading-relaxed text-brand-text-light">Nicles, Jambu Elétrico, Erônicos, Velhos Cowboys, Hylidae, Death Silence, Dream Healer, Semblanty, Vervet, Os Alquimistas, Excomungado, Zoo Humanos, Kronus, Shiver, The Roxy, CodCake, Embaraço, Machine Blues, Camaleodélico, Kamar-Taj, Boneco Voodoo, Metal Jacket, Nostalgia, Unicomics, Scalpo e The Roses.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé consolidado -->
+    <footer class="container mx-auto px-4 py-8 mt-16 text-center border-t border-gray-300">
+        <div class="flex flex-col md:flex-row items-center justify-between text-sm md:text-base">
+            <p class="font-light text-brand-text-light">&copy; 2025 by Associação dos Músicos do Acre - AMAC</p>
+            <div class="mt-4 md:mt-0 flex flex-wrap justify-center md:justify-end space-x-4 text-xs md:text-sm text-brand-text-light">
+                <a href="#" class="hover:text-brand-text-dark">musicos.acre@gmail.com</a>
+                <span class="hidden md:inline">|</span>
+                <a href="#" class="hover:text-brand-text-dark">Rio Branco - Acre, Brasil</a>
+                <span class="hidden md:inline">|</span>
+                <a href="#" class="hover:text-brand-text-dark">Política de Privacidade</a>
+                <span class="hidden md:inline">|</span>
+                <a href="#" class="hover:text-brand-text-dark">Termos e Condições</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
